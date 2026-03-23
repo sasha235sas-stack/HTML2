@@ -1,0 +1,21 @@
+.potion { 
+    width: 50px;
+    height: 80px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 30px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.heal {
+    background-color: red;
+}
+
+.mana {
+    background-color: blue;
+}
+
+.poison {
+    background-color: green;
+}
